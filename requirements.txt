@@ -4,3 +4,4 @@ xpinyin
 feedgen
 Jinja2
 transliterate
+lxml<6.1.3
